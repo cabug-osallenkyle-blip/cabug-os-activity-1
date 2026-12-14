@@ -1,0 +1,258 @@
+/* Simple Personal Portfolio CSS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #fff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1, h2, h3 {
+    color: #222;
+}
+
+.site-header {
+    background: #f2f2f2;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.brand {
+    color: #222;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand span, .hero h1 span {
+    color: #2874b8;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.main-nav a {
+    color: #333;
+    text-decoration: none;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #2874b8;
+    text-decoration: underline;
+}
+
+.hero {
+    width: 88%;
+    max-width: 1000px;
+    margin: 45px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.eyebrow, .card-tag {
+    color: #2874b8;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.lead, .page-heading p, .highlight-card p, .card-body p, .content-panel p,
+.contact-info p, .small-note, .form-note {
+    color: #666;
+}
+
+.hero-art img, .about-image {
+    width: 100%;
+    max-width: 380px;
+    margin: auto;
+}
+
+.art-note {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+.button {
+    display: inline-block;
+    background: #2874b8;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #1d568a;
+}
+
+.text-link {
+    color: #2874b8;
+    margin-left: 12px;
+}
+
+.section, .page-wrap {
+    width: 88%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.section {
+    padding: 15px 0;
+}
+
+.intro, .about-layout, .contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.highlight-grid, .card-grid, .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 88%;
+    max-width: 1000px;
+    margin: 25px auto 45px;
+}
+
+.highlight-card, .project-card, .content-panel, .contact-form, .contact-info,
+.gallery-grid figure {
+    padding: 16px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.number {
+    color: #2874b8;
+    font-weight: bold;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+}
+
+.project-card > img, .gallery-grid img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding-top: 12px;
+}
+
+.card-body h2 {
+    font-size: 21px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background: #eee;
+}
+
+.contact-form label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+.contact-form input, .contact-form select, .contact-form textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #bbb;
+    font: inherit;
+}
+
+.info-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.site-footer {
+    background: #f2f2f2;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.site-footer p {
+    margin: 3px;
+}
+
+.footer-small {
+    color: #666;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .hero, .intro, .about-layout, .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-grid, .card-grid, .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .site-header {
+        display: block;
+    }
+
+    .main-nav {
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 450px) {
+    .highlight-grid, .card-grid, .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
